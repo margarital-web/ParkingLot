@@ -1,0 +1,2 @@
+AI Disclosure
+AI helped me understand java concepts and explained how different parts of the code should work. When I faced errors, I used it to understand why they occurred.AI helped me improve my understanding of the code and also learn how to solve problems independently
